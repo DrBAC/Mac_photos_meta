@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Exported data — may contain personal metadata
+*.csv
+*.json
+*.parquet
+*.pkl
+*.db
+
+# OS
+.DS_Store
+.claude/

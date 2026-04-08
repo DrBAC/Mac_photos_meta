@@ -1,0 +1,7 @@
+osxphotos
+pandas
+jupyter
+notebook
+matplotlib
+seaborn
+plotly
